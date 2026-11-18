@@ -1,0 +1,14 @@
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large datasets and backups
+RAG_LLM/WELFake_Dataset.csv
+RAG_LLM/WELFake_Dataset_corrupt_backup.csv
+
+# Local fine-tuned model
+RAG_LLM/flan-t5-finetuned-climate/
