@@ -1,40 +1,176 @@
-# Fake-news-detection
+# 📰 AI-Powered Fake News Detection using NLP, Machine Learning & RAG
 
-The spread of misinformation leads to societal polarization and the development of conspiracy theories. It is a way to sabotage social welfare and a source of destabilization in the modern world. This projects was initiated to see possibilities to tackle this problem and see how well AI-based detectors perform at the detection of disinformation.
+An AI-powered Fake News Detection project combining **Traditional Natural Language Processing (NLP), Machine Learning, and Retrieval-Augmented Generation (RAG)** to analyze news articles and identify potentially misleading information.
 
-A **NLP_Features** directory contains my implementation of the solution with the Traditional NLP features extracted from articles.
-The **RAG_LLM** folder contains an implementation of RAG LLM for this problem.
+This project explores how traditional machine learning approaches and modern LLM-based techniques can be integrated for fake news analysis.
 
-## Structure
+## 🚀 Project Overview
+
+The project consists of two major components:
+
+### 1. NLP & Machine Learning (`NLP_Features`)
+
+This module implements traditional NLP-based fake news detection.
+
+- Text preprocessing and feature extraction.
+- Fact-related feature analysis.
+- Machine learning classification.
+- Logistic Regression and Random Forest approaches.
+- Trained NLP classification model stored using Joblib.
+- Feature datasets for model development.
+
+### 2. RAG & LLM (`RAG_LLM`)
+
+This module implements a Retrieval-Augmented Generation pipeline.
+
+- Climate-related article extraction.
+- Knowledge base creation and processing.
+- Context retrieval and prompt generation.
+- FLAN-T5 fine-tuning workflow.
+- RAG-based article classification.
+- Prepared datasets for LLM experiments.
+
+### 3. NLP and RAG Integration
+
+`RAG_NLP_Integration.py` brings the NLP and RAG components together into a combined project workflow.
+
+## ✨ Key Features
+
+- NLP-based feature extraction.
+- Machine Learning-based fake news classification.
+- Fact-related feature analysis.
+- Trained model saved in Joblib format.
+- Climate article extraction.
+- Knowledge base-based information retrieval.
+- RAG and LLM integration.
+- FLAN-T5 fine-tuning dataset preparation.
+- Final prediction dataset generation.
+
+## 🛠️ Technologies Used
+
+- Python
+- Natural Language Processing (NLP)
+- Machine Learning
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- FLAN-T5
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+- Git and GitHub
+
+## 📂 Project Structure
+
+```text
+Fake-news-detection/
+│
+├── NLP_Features/
+│   ├── Extract_WelFake.py
+│   ├── Fact_Ratio.py
+│   ├── NLP_FE.py
+│   ├── NLP_ML.py
+│   ├── feature_a.csv
+│   ├── feature_a2.csv
+│   ├── nlp_fake_news_model.joblib
+│   ├── requirements.txt
+│   └── README.md
+│
+├── RAG_LLM/
+│   ├── RAG_classify.py
+│   ├── extract_climate_articles.py
+│   ├── finetune.py
+│   ├── generate_prompts.py
+│   ├── climate_articles.csv
+│   ├── feature_final_flan_t5.csv
+│   ├── flan_t5_finetune_dataset.jsonl
+│   ├── know_base.csv
+│   ├── know_base_new.csv
+│   └── README.md
+│
+├── RAG_NLP_Integration.py
+├── final_predictions.csv
+├── .gitignore
+└── README.md
 ```
 
-├── NLP_Features                      
-  ├── know_base.csv                  # CSV file with factual statements (knowledge base)
-  ├── Exrtact_WelFake.py             # Extract climate change articles
-  ├── NLP_FE.py                      # NLP feature extraction script
-  ├── Fact_Ratio.py                  # Knowledge base matching script
-  ├── NLP_ML.py                      # Final classification model training script
-  └── README.md                      # Readme for NLP
-├── RAG_LLM                          
-  ├── extract_climate_articles.py    # Extracts climate-related articles from the WELFake dataset using keyword filtering
-  ├── generate_prompts.py            # Retrieves context from a knowledge base and generates prompts for fine-tuning
-  ├── finetune_flan_t5.py            # Fine-tunes [FLAN-T5](https://huggingface.co/google/flan-t5-base) using the prepared prompts
-  ├── classify_articles.py           # Classifies new articles using the fine-tuned model
-  ├── know_base.csv                  # A CSV file containing factual climate knowledge for semantic retrieval
-  └── README.md                      # Readme for RAG LLM
-└── README.md                        # ← You are here
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/awanishsingh123/AI-Powered-Fake-News-Detection-with-ML-and-RAG.git
 ```
 
-## Results
+### 2. Navigate to the project directory
 
-The Random Forest has obtained high performance on test data while low on out-of-domain data. 
-On the other hand, there is the Logistic regression model, which has obtained better generalization.
-RAG_LLM obtained very good results when tested on the same dataset, but much worse on the evaluation dataset, suggesting that the distribution of data is very different in feature space.
-The fact that the same situation occurred both for the NLP machine learning approaches and RAG LLM proves that point.
+```bash
+cd AI-Powered-Fake-News-Detection-with-ML-and-RAG
+```
 
-| **Model**      | **Test** | **Evaluation** |
-|---------------------|---------------|---------------------|
-| Logistic regression | 0.916         | 0.793               |
-| Random Forest       | 0.930         | 0.714               |
-| RAG_LLM             | 0.99          | 0.69                |
+### 3. Create a virtual environment
 
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the environment (Windows)
+
+```bash
+.venv\Scripts\activate
+```
+
+### 5. Install NLP dependencies
+
+```bash
+pip install -r NLP_Features/requirements.txt
+```
+
+Additional dependencies may be required for the RAG and LLM modules depending on their configuration.
+
+## ▶️ Main Project Files
+
+| File | Description |
+|---|---|
+| `Extract_WelFake.py` | Dataset extraction |
+| `Fact_Ratio.py` | Fact-related feature analysis |
+| `NLP_FE.py` | NLP feature extraction |
+| `NLP_ML.py` | Machine learning classification |
+| `RAG_classify.py` | RAG-based classification |
+| `extract_climate_articles.py` | Climate article extraction |
+| `generate_prompts.py` | Prompt generation |
+| `finetune.py` | Fine-tuning workflow |
+| `RAG_NLP_Integration.py` | NLP and RAG integration |
+
+## 📊 Results
+
+The project explores the performance of traditional machine learning and RAG-based approaches.
+
+| Model | Test Accuracy | Evaluation Accuracy |
+|---|---:|---:|
+| Logistic Regression | 0.916 | 0.793 |
+| Random Forest | 0.930 | 0.714 |
+| RAG_LLM | 0.990 | 0.690 |
+
+These are previously recorded experimental results. Performance may vary depending on dataset distribution and evaluation conditions.
+
+## 🔮 Future Improvements
+
+- Real-time fake news detection.
+- Improved model generalization.
+- Integration with trusted news sources.
+- Better RAG retrieval and ranking.
+- Explainable AI for model predictions.
+- Web-based interface for users.
+
+## 👨‍💻 Author
+
+**Awanish Singh**
+
+GitHub: [awanishsingh123](https://github.com/awanishsingh123)
+
+## ⭐ Support
+
+If you find this project useful or interesting, consider giving the repository a star!
+
+**Disclaimer:** This project is intended for educational and research purposes. Predictions should not be considered definitive verification of news authenticity.
