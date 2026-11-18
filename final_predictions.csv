@@ -1,0 +1,101 @@
+Article_Index,Original_Label,NLP_Prediction,RAG_Prediction,Agreement,Final_Prediction
+1,Real News,Real News,Misinformation,Disagree,Needs Review
+2,Misinformation,Misinformation,Real News,Disagree,Needs Review
+3,Real News,Real News,Misinformation,Disagree,Needs Review
+4,Real News,Real News,Real News,Agree,Real News
+5,Misinformation,Misinformation,Real News,Disagree,Needs Review
+6,Real News,Real News,Real News,Agree,Real News
+7,Real News,Real News,Real News,Agree,Real News
+8,Misinformation,Misinformation,Real News,Disagree,Needs Review
+9,Misinformation,Misinformation,Real News,Disagree,Needs Review
+10,Real News,Real News,Misinformation,Disagree,Needs Review
+11,Misinformation,Misinformation,Real News,Disagree,Needs Review
+12,Misinformation,Misinformation,Real News,Disagree,Needs Review
+13,Real News,Real News,Real News,Agree,Real News
+14,Real News,Real News,Real News,Agree,Real News
+15,Misinformation,Misinformation,Real News,Disagree,Needs Review
+16,Misinformation,Misinformation,Real News,Disagree,Needs Review
+17,Misinformation,Misinformation,Real News,Disagree,Needs Review
+18,Real News,Real News,Misinformation,Disagree,Needs Review
+19,Real News,Real News,Real News,Agree,Real News
+20,Real News,Real News,Real News,Agree,Real News
+21,Misinformation,Misinformation,Real News,Disagree,Needs Review
+22,Misinformation,Misinformation,Real News,Disagree,Needs Review
+23,Misinformation,Misinformation,Real News,Disagree,Needs Review
+24,Misinformation,Misinformation,Real News,Disagree,Needs Review
+25,Real News,Real News,Real News,Agree,Real News
+26,Misinformation,Misinformation,Real News,Disagree,Needs Review
+27,Misinformation,Misinformation,Real News,Disagree,Needs Review
+28,Real News,Real News,Real News,Agree,Real News
+29,Misinformation,Misinformation,Real News,Disagree,Needs Review
+30,Real News,Misinformation,Real News,Disagree,Needs Review
+31,Misinformation,Misinformation,Real News,Disagree,Needs Review
+32,Real News,Real News,Real News,Agree,Real News
+33,Misinformation,Misinformation,Real News,Disagree,Needs Review
+34,Real News,Real News,Real News,Agree,Real News
+35,Real News,Real News,Real News,Agree,Real News
+36,Misinformation,Real News,Misinformation,Disagree,Needs Review
+37,Misinformation,Misinformation,Real News,Disagree,Needs Review
+38,Real News,Real News,Real News,Agree,Real News
+39,Real News,Real News,Real News,Agree,Real News
+40,Real News,Real News,Misinformation,Disagree,Needs Review
+41,Real News,Real News,Real News,Agree,Real News
+42,Real News,Real News,Real News,Agree,Real News
+43,Real News,Real News,Real News,Agree,Real News
+44,Real News,Real News,Real News,Agree,Real News
+45,Real News,Real News,Real News,Agree,Real News
+46,Misinformation,Misinformation,Real News,Disagree,Needs Review
+47,Misinformation,Misinformation,Real News,Disagree,Needs Review
+48,Misinformation,Misinformation,Real News,Disagree,Needs Review
+49,Real News,Real News,Real News,Agree,Real News
+50,Misinformation,Misinformation,Real News,Disagree,Needs Review
+51,Misinformation,Misinformation,Real News,Disagree,Needs Review
+52,Misinformation,Misinformation,Real News,Disagree,Needs Review
+53,Real News,Real News,Real News,Agree,Real News
+54,Misinformation,Misinformation,Real News,Disagree,Needs Review
+55,Real News,Real News,Misinformation,Disagree,Needs Review
+56,Real News,Real News,Misinformation,Disagree,Needs Review
+57,Real News,Real News,Real News,Agree,Real News
+58,Real News,Real News,Real News,Agree,Real News
+59,Real News,Real News,Real News,Agree,Real News
+60,Misinformation,Misinformation,Real News,Disagree,Needs Review
+61,Real News,Real News,Real News,Agree,Real News
+62,Misinformation,Misinformation,Real News,Disagree,Needs Review
+63,Real News,Real News,Real News,Agree,Real News
+64,Real News,Real News,Real News,Agree,Real News
+65,Real News,Real News,Misinformation,Disagree,Needs Review
+66,Misinformation,Misinformation,Real News,Disagree,Needs Review
+67,Misinformation,Misinformation,Real News,Disagree,Needs Review
+68,Real News,Real News,Misinformation,Disagree,Needs Review
+69,Misinformation,Misinformation,Real News,Disagree,Needs Review
+70,Misinformation,Misinformation,Real News,Disagree,Needs Review
+71,Misinformation,Misinformation,Real News,Disagree,Needs Review
+72,Real News,Real News,Real News,Agree,Real News
+73,Misinformation,Misinformation,Real News,Disagree,Needs Review
+74,Misinformation,Misinformation,Real News,Disagree,Needs Review
+75,Real News,Real News,Real News,Agree,Real News
+76,Real News,Real News,Real News,Agree,Real News
+77,Misinformation,Misinformation,Real News,Disagree,Needs Review
+78,Real News,Real News,Real News,Agree,Real News
+79,Real News,Real News,Real News,Agree,Real News
+80,Misinformation,Misinformation,Real News,Disagree,Needs Review
+81,Misinformation,Misinformation,Real News,Disagree,Needs Review
+82,Misinformation,Misinformation,Real News,Disagree,Needs Review
+83,Real News,Real News,Real News,Agree,Real News
+84,Real News,Real News,Real News,Agree,Real News
+85,Misinformation,Misinformation,Real News,Disagree,Needs Review
+86,Real News,Real News,Real News,Agree,Real News
+87,Real News,Real News,Real News,Agree,Real News
+88,Misinformation,Misinformation,Real News,Disagree,Needs Review
+89,Misinformation,Misinformation,Real News,Disagree,Needs Review
+90,Misinformation,Misinformation,Real News,Disagree,Needs Review
+91,Misinformation,Misinformation,Real News,Disagree,Needs Review
+92,Real News,Real News,Real News,Agree,Real News
+93,Real News,Real News,Real News,Agree,Real News
+94,Real News,Real News,Misinformation,Disagree,Needs Review
+95,Misinformation,Misinformation,Real News,Disagree,Needs Review
+96,Misinformation,Misinformation,Real News,Disagree,Needs Review
+97,Real News,Real News,Real News,Agree,Real News
+98,Misinformation,Misinformation,Real News,Disagree,Needs Review
+99,Misinformation,Misinformation,Real News,Disagree,Needs Review
+100,Misinformation,Misinformation,Real News,Disagree,Needs Review
