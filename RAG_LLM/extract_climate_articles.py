@@ -1,4 +1,4 @@
-﻿+# Extract Climate-Related Articles from WELFake Dataset
+﻿# Extract Climate-Related Articles from WELFake Dataset
 
 import pandas as pd
 import re
